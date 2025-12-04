@@ -9,6 +9,7 @@ import Provider from './pages/Provider';
 import Profile from './pages/Profile';
 import WellnessCouncil from './pages/WellnessCouncil';
 import Messages from './pages/Messages';
+import BookAppointment from './pages/BookAppointment';
 
 function App() {
   const location = useLocation();
@@ -27,6 +28,7 @@ function App() {
         <Route path="/profile" element={<Profile />} />
         <Route path="/wellness-council" element={<WellnessCouncil />} />
         <Route path="/messages" element={<Messages />} />
+        <Route path="/book-appointment" element={<BookAppointment />} />
       </Routes>
     </>
   );

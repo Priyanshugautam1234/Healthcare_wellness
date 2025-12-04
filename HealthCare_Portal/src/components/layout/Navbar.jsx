@@ -1,6 +1,6 @@
 import React from 'react';
 import { NavLink, useNavigate } from 'react-router-dom';
-import { LayoutDashboard, User, HeartHandshake, MessageSquare, LogOut } from 'lucide-react';
+import { LayoutDashboard, User, HeartHandshake, MessageSquare, LogOut, Calendar } from 'lucide-react';
 import styles from './Navbar.module.css';
 
 const Navbar = () => {
@@ -45,6 +45,13 @@ const Navbar = () => {
                 >
                     <MessageSquare size={20} />
                     Messages
+                </NavLink>
+                <NavLink
+                    to="/book-appointment"
+                    className={({ isActive }) => `${styles.link} ${isActive ? styles.active : ''}`}
+                >
+                    <Calendar size={20} />
+                    Appointment
                 </NavLink>
                 <button onClick={handleLogout} className={`${styles.link} ${styles.logoutBtn}`}>
                     <LogOut size={20} />

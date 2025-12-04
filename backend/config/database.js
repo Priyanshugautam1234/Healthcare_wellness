@@ -2,7 +2,7 @@ const sqlite3 = require('sqlite3').verbose();
 const path = require('path');
 
 // Create database file in the backend directory
-const dbPath = path.join(__dirname, 'healthcare.db');
+const dbPath = path.join(__dirname, '../healthcare.db');
 
 // Create and connect to database
 const db = new sqlite3.Database(dbPath, (err) => {

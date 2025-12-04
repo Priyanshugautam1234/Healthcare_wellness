@@ -37,6 +37,8 @@ HealthCare_Portal/
 │   ├── init-db.sql              # SQL schema (reference)
 │   ├── healthcare.db            # SQLite database file
 │   └── package.json
+|   |__ verify-appointnment.js
+|   |___ verify-user.js
 └── HealthCare_Portal/
     ├── src/
     │   ├── components/
@@ -55,6 +57,7 @@ HealthCare_Portal/
     │   │   ├── Messages.jsx
     │   │   ├── Login.jsx
     │   │   └── Register.jsx
+    |   |   |__ BookAppointment.jsx
     │   ├── App.jsx
     │   └── main.jsx
     ├── public/
